@@ -137,7 +137,7 @@ export const CORE_FOCUS_AREAS: FocusArea[] = [
   {
     title: "Computer Vision",
     tag: "Detection & CNNs",
-    detail: "Solar flare localization, live facial expression classification, and pretrained timm backbones.",
+    detail: "Live facial expression classification, real-time OpenCV pipelines, and pretrained timm backbones.",
   },
   {
     title: "Production ML",
@@ -324,55 +324,6 @@ export const PROJECTS: ProjectItem[] = [
     ],
     repoUrl: "https://github.com/Eladjeletabdelmalek",
     accent: "indigo",
-  },
-  {
-    id: "nasa-sdo-solar",
-    title: "NASA SDO Solar Imagery & Flare Detection",
-    subtitle: "Astrophysics CV · Multi-Wavelength Classification & Localization",
-    category: "Computer Vision",
-    featured: true,
-    badge: ">99% Val Acc",
-    tags: ["NASA SDO/AIA", "HMI", "OpenCV", "Deep Learning"],
-    summary:
-      "Multi-wavelength SDO/AIA & HMI dataset curation, automated color-band classifier exceeding 99% validation accuracy, and contour-based flare bounding boxes.",
-    problem:
-      "Solar Dynamics Observatory feeds span distinct ultraviolet AIA bands and HMI magnetograms that require precise channel identification before localized active-region and solar flare detection can run reliably.",
-    pipeline: [
-      {
-        step: "01",
-        title: "SDO/AIA & HMI Dataset Curation",
-        detail: "Structured multi-wavelength solar imagery across AIA color-bands and HMI magnetic maps with clean train/val splits.",
-      },
-      {
-        step: "02",
-        title: "Color-Band Classification",
-        detail: "Deep CNN classifier discriminates solar wavelength channels with >99% validation accuracy.",
-      },
-      {
-        step: "03",
-        title: "OpenCV Flare Localization",
-        detail: "Adaptive thresholding and contour extraction isolate high-intensity solar flare regions into bounding boxes.",
-      },
-      {
-        step: "04",
-        title: "Verification & Overlay",
-        detail: "Visualizes detected active regions with coordinates for downstream space-weather analysis.",
-      },
-    ],
-    techStack: ["Python", "PyTorch", "OpenCV", "NumPy", "Matplotlib", "NASA SDO API"],
-    metrics: [
-      { label: "Val Accuracy", value: ">99%" },
-      { label: "Sensors", value: "AIA & HMI" },
-      { label: "Detection", value: "Contour BBox" },
-      { label: "Pipeline", value: "End-to-end CV" },
-    ],
-    highlights: [
-      "Curated a balanced multi-wavelength dataset from NASA SDO/AIA & HMI imagery.",
-      "Exceeded 99% validation accuracy on spectral color-band classification.",
-      "Built a fast, deterministic OpenCV contour extractor for solar flare bounding-box localization.",
-    ],
-    repoUrl: "https://github.com/Eladjeletabdelmalek",
-    accent: "cyan",
   },
   {
     id: "synthetic-data-gan",
